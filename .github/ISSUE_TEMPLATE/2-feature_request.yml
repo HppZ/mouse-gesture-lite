@@ -1,0 +1,36 @@
+name: Feature request · 功能建议
+description: Suggest a new gesture action or an improvement · 建议新的手势动作或改进
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Mouse Gesture Lite aims to stay lightweight, so not every suggestion can be added — but every one is read. · Mouse Gesture Lite 以轻量为目标，不是每条建议都会加入，但每条都会认真看。
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to do? · 你想做什么？
+      description: "Describe the situation or problem first. · 先说说遇到的场景或问题。"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested solution · 建议的做法
+      description: "Which gesture or drag, and what should it do? · 用什么手势或拖拽、执行什么操作？"
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you have tried · 试过的其他办法
+    validations:
+      required: false
+  - type: input
+    id: extension-version
+    attributes:
+      label: Extension version · 扩展版本
+      placeholder: "1.7.0"
+    validations:
+      required: false
