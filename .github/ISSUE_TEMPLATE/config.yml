@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Email · 邮件联系
-    url: https://github.com/HppZ/mouse-gesture-lite#contact
-    about: "No GitHub account? Email haopengzi@outlook.com · 没有 GitHub 账号？请发邮件到 haopengzi@outlook.com"
+  - name: Email · 邮件
+    url: https://github.com/HppZ/mouse-gesture-lite#feedback
+    about: "haopengzi@outlook.com"
   - name: Privacy policy · 隐私政策
     url: https://github.com/HppZ/mouse-gesture-lite/blob/main/PRIVACY.md
     about: How Mouse Gesture Lite handles your data · Mouse Gesture Lite 如何处理你的数据
