@@ -6,7 +6,7 @@ Mouse Gesture Lite is a Chrome extension for controlling the browser with your m
 
 It is free, with no paid or Pro version, no ads and no analytics.
 
-- Install: coming soon to the Chrome Web Store
+- Install: [Mouse Gesture Lite on the Chrome Web Store](https://chromewebstore.google.com/detail/mouse-gesture-lite/dghcngcmfkdecgghblgbmfkkfnighghj)
 - Privacy policy: [PRIVACY.md](PRIVACY.md)
 - Feedback: [open an issue](https://github.com/HppZ/mouse-gesture-lite/issues/new/choose) or email haopengzi@outlook.com
 
@@ -86,7 +86,7 @@ Mouse Gesture Lite 是一个用鼠标操作浏览器的 Chrome 扩展：按住�
 
 本扩展免费，没有付费版或 Pro 版，没有广告和统计。
 
-- 安装：即将上架 Chrome 应用商店
+- 安装：[Chrome 应用商店里的 Mouse Gesture Lite](https://chromewebstore.google.com/detail/mouse-gesture-lite/dghcngcmfkdecgghblgbmfkkfnighghj)
 - 隐私政策：[PRIVACY.md](PRIVACY.md#中文)
 - 反馈：[提交 Issue](https://github.com/HppZ/mouse-gesture-lite/issues/new/choose)，或发邮件到 haopengzi@outlook.com
 
